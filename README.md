@@ -2,7 +2,7 @@
 
 # Hi, I'm Rajesh Shah
 
-### Lead Full-Stack Engineer | Node.js | TypeScript | React | Microservices | Azure
+### Technical Architect | Lead Full-Stack Engineer | Node.js | TypeScript | React | Java / Spring Boot | Cloud
 
 I turn requirements into reliable releases and coffee into pull requests.  
 The second pipeline still has no automated tests.
@@ -14,7 +14,7 @@ The second pipeline still has no automated tests.
 
 ## A little about me
 
-I am a lead full-stack engineer with 11+ years of experience building web, mobile, and cloud applications. My day-to-day work covers Node.js, TypeScript, React, Angular, Ionic, microservices, event-driven systems, and Microsoft Azure.
+I am a technical architect and lead full-stack engineer with 11+ years of experience building web, mobile, and cloud applications. My day-to-day work covers Node.js, TypeScript, React, Angular, Ionic, Java, Spring Boot, microservices, event-driven systems, AWS, and Microsoft Azure.
 
 Professionally, I design healthcare and communications platforms, lead modernization work, improve engineering quality, and mentor developers. My recent work includes systems supporting 10,000+ concurrent users, multilingual communication workflows, and automated CI/CD pipelines.
 
