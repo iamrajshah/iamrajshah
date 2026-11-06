@@ -45,9 +45,8 @@ A multilingual, offline-first devotional content application for Android and iOS
 
 **Stack:** Ionic React, Capacitor, PDF.js, Cloudflare Workers, and shared TypeScript contracts
 
-- [Download on Google Play](https://play.google.com/store/apps/details?id=io.github.iamrajshah.aaradhanasetu)
-- [Support](https://iamrajshah-apps.pages.dev/aaradhanasetu/support/)
-- [Privacy policy](https://iamrajshah-apps.pages.dev/aaradhanasetu/privacy/)
+- [Download on Google Play (Android)](https://play.google.com/store/apps/details?id=io.github.iamrajshah.aaradhanasetu)
+- [Download on Apple Store (IOS)](https://apps.apple.com/us/app/aaradhanasetu/id6828031500)
 - [Public product showcase](https://github.com/iamrajshah/aaradhana-setu-showcase)
 
 </td>
