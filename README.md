@@ -41,12 +41,12 @@ A mobile-first, multi-tenant retail SaaS platform for staff billing, inventory, 
 
 ### AaradhanaSetu
 
-A multilingual, offline-first devotional content application for Android and iOS, with verified downloads and an in-app PDF reader.
+A devotional app for Android and iOS with Daily Darshan, offline PDF reading and separate Jaap counters for each chant. The 1.1.0 update, submitted to both stores, adds a devotional audio library, personal playlists and offline listening.
 
 **Stack:** Ionic React, Capacitor, PDF.js, Cloudflare Workers, and shared TypeScript contracts
 
 - [Download on Google Play (Android)](https://play.google.com/store/apps/details?id=io.github.iamrajshah.aaradhanasetu)
-- [Download on Apple Store (IOS)](https://apps.apple.com/us/app/aaradhanasetu/id6828031500)
+- [Download on the App Store (iOS)](https://apps.apple.com/us/app/aaradhanasetu/id6828031500)
 - [Public product showcase](https://github.com/iamrajshah/aaradhana-setu-showcase)
 
 </td>
