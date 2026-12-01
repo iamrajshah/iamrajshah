@@ -55,6 +55,15 @@ A devotional app for Android and iOS with Daily Darshan, offline PDF reading and
 
 Kirana POS handles retail operations. AaradhanaSetu handles devotional reading. Apparently my definition of "full stack" also includes inventory and spirituality.
 
+### Soch Sakar · सोच साकार
+
+An idea-to-explainer video founder pilot with researched scripts, Hindi narration, captions, motion graphics and reviewed Instagram sharing.
+
+**Stack:** Next.js, React, TypeScript, Supabase/PostgreSQL, Cloudflare Workers/R2, Kokoro and Remotion
+
+- [Public product showcase and narrated overview](https://github.com/iamrajshah/soch-sakar-showcase)
+- Private application source and implementation handbook
+
 ## Tools I reach for
 
 <div align="center">
