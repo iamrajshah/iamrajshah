@@ -43,7 +43,7 @@ A mobile-first, multi-tenant retail SaaS platform for staff billing, inventory, 
 
 An Android and iOS devotional app with Daily Darshan, local Panchang, a PDF and audio library, offline reading and listening, personal playlists, and a separate Jaap counter for each chant.
 
-Version 1.2.0 is available on both stores. The tested 1.3.0 candidate adds a devotional calendar with reminders, Mandir Mode, bulk offline saving, and filters for Sanskrit and mixed-language content.
+Version 1.2.0 is available on both stores. Version 1.3.0 has been submitted to the App Store and Google Play for review. It adds a devotional calendar with reminders, Mandir Mode, bulk offline saving, and filters for Sanskrit and mixed-language content.
 
 **Stack:** Ionic React, Capacitor, PDF.js, Cloudflare Workers, and shared TypeScript contracts
 
