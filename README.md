@@ -41,13 +41,16 @@ A mobile-first, multi-tenant retail SaaS platform for staff billing, inventory, 
 
 ### AaradhanaSetu
 
-A devotional app for Android and iOS with Daily Darshan, offline PDF reading and separate Jaap counters for each chant. The 1.1.0 update, submitted to both stores, adds a devotional audio library, personal playlists and offline listening.
+An Android and iOS devotional app with Daily Darshan, local Panchang, a PDF and audio library, offline reading and listening, personal playlists, and a separate Jaap counter for each chant.
+
+Version 1.2.0 is available on both stores. The tested 1.3.0 candidate adds a devotional calendar with reminders, Mandir Mode, bulk offline saving, and filters for Sanskrit and mixed-language content.
 
 **Stack:** Ionic React, Capacitor, PDF.js, Cloudflare Workers, and shared TypeScript contracts
 
 - [Download on Google Play (Android)](https://play.google.com/store/apps/details?id=io.github.iamrajshah.aaradhanasetu)
 - [Download on the App Store (iOS)](https://apps.apple.com/us/app/aaradhanasetu/id6828031500)
 - [Public product showcase](https://github.com/iamrajshah/aaradhana-setu-showcase)
+- [1.3.0 iPhone and Android screenshots](https://github.com/iamrajshah/aaradhana-setu-showcase/tree/main/assets/1.3.0)
 
 </td>
 </tr>
